@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071a33">
+<meta name="description" content="B&L Eletros — assistência técnica e conserto de eletrônicos.">
+<title>B&L Eletros | Assistência Técnica</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#071a33;--blue:#1266d6;--cyan:#42c7f5;--pale:#eaf4ff;--ink:#10233c;--muted:#60748d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"DM Sans",sans-serif;color:var(--ink);background:#fff}
+a{text-decoration:none;color:inherit}.container{width:min(1140px,88%);margin:auto}
+header{height:78px;background:#071a33;color:white;display:flex;align-items:center;position:absolute;top:0;left:0;width:100%;z-index:5;border-bottom:1px solid #ffffff1c}
+.nav{display:flex;align-items:center;justify-content:space-between}.brand{font:900 27px Montserrat,sans-serif;letter-spacing:-1.5px}.brand b{color:#42c7f5}.brand small{display:block;font:700 8px "DM Sans";letter-spacing:3px;color:#a8c8ec;margin-top:2px}
+nav{display:flex;gap:30px;font-size:13px;color:#dbeaff}nav a:hover{color:var(--cyan)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:linear-gradient(135deg,#42c7f5,#1266d6);color:white;padding:14px 22px;border-radius:7px;font-size:12px;font-weight:800;letter-spacing:.6px;box-shadow:0 8px 22px #1266d633;transition:.2s}.btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px #1266d64a}
+.hero{min-height:710px;padding:150px 0 90px;display:flex;align-items:center;color:white;background:linear-gradient(90deg,rgba(4,18,39,.97) 0%,rgba(5,28,57,.9) 48%,rgba(5,28,57,.42) 100%),url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=2000&q=85') center/cover}
+.hero-content{max-width:650px}.tag{display:inline-block;color:#8fe3ff;border:1px solid #42c7f566;background:#42c7f51a;border-radius:30px;padding:8px 13px;font-size:10px;font-weight:800;letter-spacing:2px}.hero h1{font:900 clamp(48px,7vw,82px)/1.02 Montserrat,sans-serif;letter-spacing:-3px;margin:23px 0}.hero h1 span{color:#42c7f5}.hero p{max-width:520px;color:#d1e1f4;line-height:1.85;font-size:15px;margin-bottom:30px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}.btn-ghost{display:inline-flex;align-items:center;border:1px solid #ffffff6b;border-radius:7px;padding:14px 20px;font-size:12px;font-weight:800}
+.trust{background:white;box-shadow:0 10px 35px #071a3310;position:relative;margin-top:-35px;border-radius:12px;padding:24px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.trust-item{display:flex;align-items:center;gap:13px;justify-content:center}.trust-icon{width:43px;height:43px;border-radius:12px;background:var(--pale);display:grid;place-items:center;color:var(--blue);font-size:21px}.trust strong{display:block;font-size:13px}.trust span{font-size:11px;color:var(--muted)}
+section.content{padding:100px 0}.section-title{text-align:center;max-width:650px;margin:0 auto 45px}.section-title small{font-size:10px;letter-spacing:3px;color:var(--blue);font-weight:900}.section-title h2{font:800 clamp(30px,4vw,44px) Montserrat,sans-serif;letter-spacing:-1.5px;margin:12px 0}.section-title p{font-size:14px;color:var(--muted);line-height:1.8}
+.services{background:#f5f9ff}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{padding:29px;background:white;border:1px solid #e3edf9;border-radius:12px;box-shadow:0 10px 30px #0d3b7010;transition:.2s}.card:hover{transform:translateY(-5px);box-shadow:0 15px 35px #0d3b701a}.card-icon{height:52px;width:52px;border-radius:14px;background:var(--pale);display:grid;place-items:center;color:var(--blue);font-size:25px}.card h3{font:800 17px Montserrat;margin:20px 0 9px}.card p{color:var(--muted);font-size:13px;line-height:1.75;margin:0}
+.devices{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.device-photo{min-height:410px;border-radius:16px;background:linear-gradient(0deg,#071a3340,#071a3300),url('https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=1100&q=85') center/cover}.devices h2{font:800 clamp(30px,4vw,43px)/1.15 Montserrat;letter-spacing:-1.5px}.devices p{color:var(--muted);font-size:14px;line-height:1.85}.device-list{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:24px 0}.device-list span{font-size:13px;font-weight:700;color:#24415f}.device-list span:before{content:"✓";color:var(--blue);font-weight:900;margin-right:9px}
+.steps{background:var(--navy);color:white}.steps .section-title p{color:#b8cce4}.steps .section-title h2{color:white}.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.step{border:1px solid #ffffff22;border-radius:12px;padding:25px;background:#ffffff08}.step-num{font:900 32px Montserrat;color:var(--cyan)}.step h3{font:700 17px Montserrat;margin:12px 0 8px}.step p{font-size:13px;line-height:1.7;color:#b8cce4}
+.contact{background:linear-gradient(120deg,#eaf4ff,#f7fbff)}.contact-box{background:white;border-radius:18px;padding:48px;display:flex;justify-content:space-between;align-items:center;gap:30px;box-shadow:0 15px 50px #0d3b7012}.contact-box h2{font:800 clamp(26px,4vw,38px) Montserrat;margin:0 0 10px;letter-spacing:-1px}.contact-box p{margin:0;color:var(--muted);font-size:14px;line-height:1.7}
+footer{background:#06152a;color:#a9bdd5;padding:30px 0;font-size:12px}.footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.footer-brand{color:white;font:900 21px Montserrat}.footer-brand b{color:var(--cyan)}
+@media(max-width:800px){nav{display:none}.hero{min-height:650px;background-position:58% center}.cards{grid-template-columns:1fr 1fr}.devices{grid-template-columns:1fr;gap:28px}.device-photo{min-height:300px}.steps-grid{grid-template-columns:1fr}.contact-box{padding:30px;display:block}.contact-box .btn{margin-top:22px}.trust{grid-template-columns:1fr;gap:15px}.trust-item{justify-content:flex-start}}
+@media(max-width:500px){.cards{grid-template-columns:1fr}.hero h1{letter-spacing:-2px}.container{width:90%}.hero{padding-top:130px}.device-list{grid-template-columns:1fr 1fr}.footer-row{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="container nav">
+  <a href="#inicio" class="brand">B&L <b>ELETROS</b><small>ASSISTÊNCIA TÉCNICA</small></a>
+  <nav><a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#aparelhos">Aparelhos</a><a href="#contato">Contato</a></nav>
+  <a class="btn" href="https://wa.me/558399549961" target="_blank" rel="noopener noreferrer">FALE CONOSCO ↗</a>
+</div></header>
+
+<main>
+<section class="hero" id="inicio"><div class="container">
+  <div class="hero-content">
+    <span class="tag">TECNOLOGIA • CUIDADO • CONFIANÇA</span>
+    <h1>SEU ELETRÔNICO<br><span>EM BOAS MÃOS.</span></h1>
+    <p>Conserto e assistência técnica de eletrônicos com atenção aos detalhes, transparência e compromisso com a qualidade. Conte com a B&L Eletros para cuidar dos seus aparelhos.</p>
+    <div class="hero-actions"><a class="btn" href="https://wa.me/558399549961" target="_blank" rel="noopener noreferrer">📱 SOLICITAR ATENDIMENTO</a><a class="btn-ghost" href="#servicos">CONHEÇA OS SERVIÇOS</a></div>
+  </div>
+</div></section>
+
+<div class="container trust">
+  <div class="trust-item"><div class="trust-icon">🛠</div><div><strong>Serviço cuidadoso</strong><span>Atenção em cada reparo</span></div></div>
+  <div class="trust-item"><div class="trust-icon">🔍</div><div><strong>Avaliação do aparelho</strong><span>Diagnóstico antes do serviço</span></div></div>
+  <div class="trust-item"><div class="trust-icon">🤝</div><div><strong>Atendimento transparente</strong><span>Você acompanha as etapas</span></div></div>
+</div>
+
+<section class="content services" id="servicos"><div class="container">
+  <div class="section-title"><small>NOSSOS SERVIÇOS</small><h2>MANUTENÇÃO COM QUALIDADE</h2><p>Atendimento para diferentes tipos de aparelhos eletrônicos. Consulte a disponibilidade do reparo para o seu equipamento.</p></div>
+  <div class="cards">
+    <article class="card"><div class="card-icon">📺</div><h3>Televisores</h3><p>Avaliação e manutenção de TVs, com análise de imagem, som e funcionamento.</p></article>
+    <article class="card"><div class="card-icon">📱</div><h3>Celulares</h3><p>Verificação de falhas e manutenção de smartphones, conforme o modelo.</p></article>
+    <article class="card"><div class="card-icon">💻</div><h3>Computadores</h3><p>Diagnóstico e manutenção de computadores e notebooks.</p></article>
+    <article class="card"><div class="card-icon">🔊</div><h3>Caixas de som</h3><p>Avaliação de equipamentos de áudio, conexões e funcionamento.</p></article>
+    <article class="card"><div class="card-icon">🎮</div><h3>Videogames</h3><p>Análise de problemas e manutenção de consoles, conforme disponibilidade.</p></article>
+    <article class="card"><div class="card-icon">🔌</div><h3>Outros eletrônicos</h3><p>Tem outro aparelho precisando de atenção? Consulte nossa equipe.</p></article>
+  </div>
+</div></section>
+
+<section class="content" id="aparelhos"><div class="container devices">
+  <div class="device-photo" role="img" aria-label="Técnico trabalhando em equipamento eletrônico"></div>
+  <div><small class="tag" style="color:#1266d6;background:#eaf4ff;border-color:#cce4ff">B&L ELETROS</small><h2>TECNOLOGIA MERECE CUIDADO ESPECIAL.</h2><p>Antes de qualquer reparo, buscamos entender o problema do aparelho e explicar as possibilidades de manutenção. Nosso objetivo é oferecer um atendimento claro do início ao fim.</p>
+    <div class="device-list"><span>Televisores</span><span>Celulares</span><span>Notebooks</span><span>Computadores</span><span>Áudio</span><span>Eletrônicos em geral</span></div>
+    <a class="btn" href="https://wa.me/558399549961" target="_blank" rel="noopener noreferrer">CONSULTAR MEU CONSERTO ↗</a>
+  </div>
+</div></section>
+
+<section class="content steps"><div class="container">
+  <div class="section-title"><small>É SIMPLES</small><h2>COMO FUNCIONA</h2><p>Um processo direto para você saber o que acontece com seu aparelho.</p></div>
+  <div class="steps-grid">
+    <article class="step"><div class="step-num">01</div><h3>Entre em contato</h3><p>Conte qual aparelho apresentou problema e descreva o que está acontecendo.</p></article>
+    <article class="step"><div class="step-num">02</div><h3>Avaliação técnica</h3><p>Verificamos o equipamento e informamos as possibilidades de reparo.</p></article>
+    <article class="step"><div class="step-num">03</div><h3>Reparo aprovado</h3><p>Com sua aprovação, seguimos com o serviço e combinamos a entrega.</p></article>
+  </div>
+</div></section>
+
+<section class="content contact" id="contato"><div class="container contact-box">
+  <div><h2>SEU APARELHO PRECISA DE CONSERTO?</h2><p>Fale com a B&L Eletros. Envie uma mensagem e consulte nosso atendimento.</p></div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap">
+    <a class="btn" href="https://wa.me/558399549961" target="_blank" rel="noopener noreferrer">CHAMAR NO WHATSAPP ↗</a>
+    <a class="btn" style="background:#123d75" href="https://www.instagram.com/yurigabriel9337/" target="_blank" rel="noopener noreferrer">INSTAGRAM @YURIGABRIEL9337 ↗</a>
+  </div>
+</div></section>
+</main>
+<footer><div class="container footer-row"><div class="footer-brand">B&L <b>ELETROS</b></div><div>Assistência técnica • Conserto de eletrônicos</div><div><a href="https://www.instagram.com/yurigabriel9337/" target="_blank" rel="noopener noreferrer">Instagram: <a href="https://www.instagram.com/yurigabriel9337/" target="_blank" rel="noopener noreferrer">@yurigabriel9337</a></a> • WhatsApp: <a href="https://wa.me/558399549961" target="_blank" rel="noopener noreferrer">(83) 9954-9961</a></div><div>© 2026 B&L Eletros. Todos os direitos reservados.</div></div></footer>
+</body>
+</html>
